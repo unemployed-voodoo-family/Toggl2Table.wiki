@@ -1,5 +1,5 @@
 ## Table of Contents
-* [What is TogglTimeSheet?](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/What-Is-TogglTimeSheet%3F)
+* [Home](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/)
 * [Manual](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Features)
   * Login
   * Main Window
