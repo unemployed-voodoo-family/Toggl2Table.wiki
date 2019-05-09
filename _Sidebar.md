@@ -9,7 +9,7 @@
       * [Formatted Time Data](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Formatted-Time-Data)
       * [Filter Options](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Filter-Options)
       * [Export](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Export)
-    * Settings
+    * [Settings](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Settings)
       * Set Work Hours
       * Stored Data
 * Installation
