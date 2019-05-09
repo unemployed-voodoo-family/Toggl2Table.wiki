@@ -11,5 +11,5 @@
       * [Export](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Export)
     * [Settings](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Settings)
       * [Set Work Hours](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Set-Work-Hours)
-      * Stored Data
+      * [Stored Data](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Stored-Data)
 * Installation
