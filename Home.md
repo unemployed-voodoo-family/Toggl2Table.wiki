@@ -8,7 +8,7 @@ Toggl Time sheet is a desktop application with functionality for formatting time
 The application strictly provides no functionality for externally modifying your Toggl data, as it is not meant to be a full wrapper for Toggl.
 
 ## Dependencies
-* **[JToggl](https://github.com/unemployed-voodoo-family/jtoggl)** - JToggl is a thrid party Java wrapper for the Toggl API, originally created by [bbaumgartner](https://github.com/bbaumgartner/jtoggl). TogglTimeSheet its own custom fork of JToggl
+* **[JToggl](https://github.com/unemployed-voodoo-family/jtoggl)** - JToggl is a third party Java wrapper for the Toggl API, originally created by [bbaumgartner](https://github.com/bbaumgartner/jtoggl). TogglTimeSheet its own custom fork of JToggl
 * **[Gson](https://github.com/google/gson)**
 * **[Apache POI](https://poi.apache.org/)**
 * **[ThreeTen](https://www.threeten.org/)**
