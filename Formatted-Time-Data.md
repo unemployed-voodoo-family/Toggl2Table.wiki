@@ -15,7 +15,7 @@ You can reach Formatted Time Data by pressing “**Formatted time data**” on t
 
 * **Accumulated hours** - How many +/- hours you have accumulated throughout the selected year. 
 
-* **Note **m- A note, as specified by the user in their work hours.
+* **Note** - A note, as specified by the user in their work hours.
 
 ![alt_text](https://raw.githubusercontent.com/unemployed-voodoo-family/Toggl2Table/wiki/Images/formatteddata.png "Formatted data")
 
