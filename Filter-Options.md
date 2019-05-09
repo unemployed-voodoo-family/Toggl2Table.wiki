@@ -7,9 +7,7 @@ In table view you can filter time entries by three parameters - projects, client
 
 * **Clients/projects/workspaces** - Clicking any one of these will bring down a drop-down menu showing all clients/projects/workspaces attached to your Toggl account. All items are checked by default. Unchecking an option will remove any time entry associated with that option from the tables. You can also choose to filter out time entries with no client/project/workspace attached to them, by selecting the _“No Client/Project/Workspace”_ option. 
 
-
 Your selected filter options are currently not saved between sessions. 
-
 
 There is a known bug in these options, where if you have a lot of clients/projects/workspaces, a scrollbar will not appear, and you will be unable to view the entries.
 
