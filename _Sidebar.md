@@ -7,7 +7,7 @@
     * [Table View](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Table-View)
       * Raw Time Data
       * Formatted Time Data
-      * Filter options
+      * [Filter Options](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Filter-Options)
       * Export
     * Settings
       * Set Work Hours
