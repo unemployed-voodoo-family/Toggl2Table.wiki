@@ -11,9 +11,9 @@ You can reach Formatted Time Data by pressing “**Formatted time data**” on t
 
 * **Worked hours** - The total worked hours for the respective day.
 
-* **+/- Hours**m- The +/- hours, or overtime hours worked for that respective day. This is calculated from your worked hours and ordinary work hours.
+* **+/- Hours** - The +/- hours, or overtime hours worked for that respective day. This is calculated from your worked hours and ordinary work hours.
 
-* **Accumulated hours**m- How many +/- hours you have accumulated throughout the selected year. 
+* **Accumulated hours** - How many +/- hours you have accumulated throughout the selected year. 
 
 * **Note **m- A note, as specified by the user in their work hours.
 
