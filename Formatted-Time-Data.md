@@ -1,3 +1,7 @@
+
+![alt_text](https://raw.githubusercontent.com/unemployed-voodoo-family/Toggl2Table/wiki/Images/formatteddata.png "Formatted data")
+
+
 You can reach Formatted Time Data by pressing “**Formatted time data**” on the top tab in the **Table view** scene. Under Formatted time data you can view your data either summarized day by day, in either weekly or monthly views. You can also view a summary of the selected time period, showing the total worked hours, and total extratime worked.
 
 
@@ -17,7 +21,6 @@ You can reach Formatted Time Data by pressing “**Formatted time data**” on t
 
 * **Note** - A note, as specified by the user in their work hours.
 
-![alt_text](https://raw.githubusercontent.com/unemployed-voodoo-family/Toggl2Table/wiki/Images/formatteddata.png "Formatted data")
 
 
 
