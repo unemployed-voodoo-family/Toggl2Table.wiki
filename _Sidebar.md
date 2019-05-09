@@ -3,7 +3,7 @@
 * [Manual](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Features)
   * [Login](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Login)
   * [Main Window](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Main-Window)
-    * Profile
+    * [Profile](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Profile)
     * Table View
     * Settings
 * Installation
