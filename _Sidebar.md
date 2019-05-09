@@ -10,6 +10,6 @@
       * [Filter Options](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Filter-Options)
       * [Export](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Export)
     * [Settings](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Settings)
-      * Set Work Hours
+      * [Set Work Hours](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Set-Work-Hours)
       * Stored Data
 * Installation
