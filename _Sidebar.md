@@ -8,7 +8,7 @@
       * [Raw Time Data](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Raw-Time-Data)
       * Formatted Time Data
       * [Filter Options](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Filter-Options)
-      * Export
+      * [Export](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Export)
     * Settings
       * Set Work Hours
       * Stored Data
