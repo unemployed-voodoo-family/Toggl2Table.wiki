@@ -4,6 +4,12 @@
   * [Login](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Login)
   * [Main Window](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Main-Window)
     * [Profile](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Profile)
-    * Table View
+    * [Table View](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Table-View)
+      * Raw Time Data
+      * Formatted Time Data
+      * Filter options
+      * Export
     * Settings
+      * Set Work Hours
+      * Stored Data
 * Installation
