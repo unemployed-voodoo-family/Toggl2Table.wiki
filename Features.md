@@ -41,8 +41,6 @@ The functionality of how we retrieve the user’s data is limited to the functio
 The application also strictly provides no functionality for externally modifying your Toggl data, as it is not meant to be a full wrapper for Toggl. All changes to your profile data or time entries, have to be done through Toggl.
 
 
-# 
-
 
 # Features
 
