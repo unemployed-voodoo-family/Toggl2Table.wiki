@@ -1,7 +1,7 @@
 ![alt_text](https://raw.githubusercontent.com/unemployed-voodoo-family/Toggl2Table/wiki/Images/setworkhours.png "Set work hours")
 
 
-With set work hours, you can set your your supposed work hours. A single _“work hours” _entry consists of a time period, as well as a number of hours, indicating the supposed working hours for each day in that time period. 
+With set work hours, you can set your your supposed work hours. A single “work hours” entry consists of a time period, as well as a number of hours, indicating the supposed working hours for each day in that time period. 
 
 Note that currently, saturdays and sundays are considered non-working days, so the supposed working hours for these days will always be set to zero.
 
