@@ -6,7 +6,7 @@
     * [Profile](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Profile)
     * [Table View](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Table-View)
       * [Raw Time Data](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Raw-Time-Data)
-      * Formatted Time Data
+      * [Formatted Time Data](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Formatted-Time-Data)
       * [Filter Options](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Filter-Options)
       * [Export](https://github.com/unemployed-voodoo-family/Toggl2Table/wiki/Export)
     * Settings
